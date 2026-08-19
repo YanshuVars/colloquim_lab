@@ -1,0 +1,9 @@
+# Ignore compiler and dev tools
+w64devkit/
+.vscode/
+
+# Compiled object files and executables
+*.o
+*.exe
+*.dll
+*.so
